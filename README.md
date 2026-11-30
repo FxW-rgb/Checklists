@@ -1,8 +1,12 @@
 # audimax events – Checklisten
 
-Mobile Arbeitshilfe mit sieben Checklisten für Aufbau, Pausenvorbereitung, Vorbestellungen und Abbau. Eine statische Website mit Suche, Filtern, lokalen Tagesständen, Fotos und Anleitungsvideos. Kein Build erforderlich.
+Mobile Arbeitshilfe mit drei Seiten: Schnellcheck, vollständige Checklisten und Anleitungen. Statische Website ohne Build.
 
-## Aktueller Stand vom 12. November 2026
+Der Schnellcheck stellt fünf Fragen. Jede Frage öffnet Zielbilder mit nummerierten, anklickbaren Ringen und derselben Auswahl als Liste. Beide öffnen denselben Hinweis aus der jeweiligen Checkliste. „Ja, geprüft“ markiert nur die Übersicht und verändert keine einzelnen Checklistenaufgaben.
+
+`bildauswahl.html` zeigt sämtliche ausgewählten Quiz-Bilder mit Markierungen und aufklappbaren Hinweisen zur Abstimmung.
+
+## Aktueller Stand vom 30. November 2026
 
 - Aufbau Alea: 21 Hauptschritte. Materialabholung und Kassenverteilung mit der Schichtleitung abstimmen; Bürovorgaben haben Vorrang. Kassentablet und EC-Gerät müssen dieselbe Nummer haben. Kassenladen an der Alea aufsteigend, an der schwarzen Bar mit den höchsten eingesetzten Nummern zuordnen.
 - Aufbau Schwarze Bar und Stehtische: acht Hauptschritte. Ein Kühlelement ab etwa 650 Gästen, zwei ab etwa 1.000 Gästen. Tablets ergonomisch platzieren; das EC-Lesegerät muss für Gäste zugänglich auf der Theke liegen.
@@ -46,7 +50,7 @@ Unveränderte Aufgaben behalten ihre IDs; neue Arbeitsumfänge haben neue IDs. E
 
 ## Medien
 
-Die Bilderübersicht enthält 43 Bildverweise mit vorhandenen Dateien, einschließlich der markierten Preistafeln und des Pustet-Aufbaus. Das bestehende Foto „Getränkelager Audimax · Lagerplätze“ dient zugleich als Referenz für Leergutpaletten. Neue Geräte- und Kassenstationsfotos sind als offene Bildplätze gekennzeichnet.
+Alle 31 Fotos aus „Audimax Bilder 2“ sind an passenden Schritten eingebunden. Insgesamt 50 Referenzfotos wurden mit dem eingebauten Bildwerkzeug bereinigt, einschließlich noch verwendeter älterer Aufnahmen. JPEG-Fassungen unter `assets/nov30/` umfassen zusammen rund 17 MB. Die Originaldateien bleiben erhalten. Glasbereitstellung zeigt ausschließlich leere Gläser.
 
 Das Originalfoto der Preistafeln bleibt erhalten. Eine zusätzliche, mit dem eingebauten Bildwerkzeug annotierte Fassung liegt unter `assets/photos/alea-prices-marked.png`. Der Bildauftrag und die Quellen sind in `assets/README.md` dokumentiert.
 
@@ -57,7 +61,10 @@ Vier komprimierte MP4-Videos liegen unter `assets/videos/` (H.264/AAC, maximal 9
 - `index.html`: drei Ansichten
 - `data.js`: aktuelle Inhalte und Medienverweise
 - `app.js`: Bedienung und Dialoge
-- `styles.css`: responsive Gestaltung
+- `styles.css` und `quiz.css`: responsive Gestaltung
+- `quiz-data.js`: Bildauswahl, Markierungen und Verweise auf bestehende Aufgaben
+- `quiz.js`: Schnellcheck und gemeinsame Hinweisdialoge
+- `bildauswahl.html` und `assets/review/`: markierte Bildauswahl zur Abstimmung
 - `state.js` und `search.js`: Speicherung, Suche und Filter
 - `CHECKLISTEN.md`: vollständige Lesefassung
 - `tests.cjs`: automatisierte Prüfungen
@@ -72,6 +79,6 @@ Keine PIN-Abfrage. Eine geheime PIN-Prüfung benötigt eine Serverfunktion. Wede
 
 ## Prüfung
 
-`node --test tests.cjs` prüft 29 Fälle, unter anderem die sieben Listen, Kassenverteilung, geänderte Reihenfolgen, getrennte Backanleitungen, entfernte Hilfsverweise, gültige Medienverweise, Suche und lokale Speicherung.
+`node --test tests.cjs quiz-tests.cjs` prüft 32 Fälle, unter anderem die sieben Listen, Kassenverteilung, geänderte Reihenfolgen, getrennte Backanleitungen, entfernte Hilfsverweise, gültige Medienverweise, Suche und lokale Speicherung.
 
-Weitere gelb markierte Varianten des Alea-Fotos zeigen die Kassenstationen, die Zuckeretagere mit Rührstäbchen sowie Glasvitrine und Getränkedisplay. Sie sind an den jeweiligen Aufbauschritten verlinkt. Die angekündigte Personalansicht der Kassenstationen bleibt als eigener offener Bildplatz bestehen.
+Die neuen Kassenfotos ergänzen die Personalansicht. Kassentablet und EC-Terminal müssen stets dieselbe Nummer haben; Nummern können bei aufeinanderfolgenden Veranstaltungen vom üblichen Bereich 1–5 abweichen. Steinernes Meer und Pustet werden je nach freigeschalteten Arealen aufgebaut. Keine zusätzlichen Temperatur- oder Licht-Sollwerte. Zuckeretagere und Rührstäbchen liegen vor dem Aufbau auf der Alea-Arbeitsfläche.

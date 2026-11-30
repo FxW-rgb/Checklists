@@ -1,4 +1,4 @@
-/* Zentrale Inhalte. Stabile Aufgaben-IDs erhalten; geänderte Arbeitsumfänge haben neue IDs. */
+/* Zentrale Inhalte. Stabile Aufgaben-IDs erhalten. */
 window.AUDIMAX_DATA = {
   "guides": [
     {
@@ -147,7 +147,8 @@ window.AUDIMAX_DATA = {
                 "Bei 650–850 Gästen: Kassenladen 1–3 verwenden. Kassenladen 1 und 2 stehen an der Alea; Kassenlade 3 wird an der schwarzen Bar mit Kassentablet 4 und EC-Gerät 4 eingesetzt.",
                 "Bei 851–1.000 Gästen: Kassenladen 1–4 verwenden, drei an der Alea und eine an der schwarzen Bar.",
                 "Bei mehr als 1.000 Gästen: Kassenladen 1–5 verwenden, drei an der Alea und zwei an der schwarzen Bar.",
-                "Stets die Hinweise und Vorgaben beachten, die im Büro hinterlegt sind."
+                "Stets die Hinweise und Vorgaben beachten, die im Büro hinterlegt sind.",
+                "Üblicherweise werden die Nummern 1–5 verwendet. Bei aufeinanderfolgenden Veranstaltungen können die Nummern abweichen. Entscheidend ist immer: Kassentablet und EC-Terminal müssen dieselbe Nummer haben."
               ]
             },
             {
@@ -199,8 +200,9 @@ window.AUDIMAX_DATA = {
           ],
           "condition": "Nur bei mehr als 1.000 Gästen",
           "photos": [
-            "fridge-queue-stored",
-            "fridge3-setup"
+            "n30-extra-fridge-stocked",
+            "n30-extra-fridge-controls",
+            "n30-extra-fridge-stored"
           ],
           "order": 3
         },
@@ -212,7 +214,7 @@ window.AUDIMAX_DATA = {
             "Den kleinen Strahler auf dem Kühlschrank platzieren und auf den ALEA-Schriftzug ausrichten."
           ],
           "photos": [
-            "counter-fridge-controls"
+            "n30-counter-fridge-switch"
           ],
           "order": 4
         },
@@ -233,7 +235,8 @@ window.AUDIMAX_DATA = {
           ],
           "order": 6,
           "photos": [
-            "coffee-controls-pending"
+            "n30-coffee-machine",
+            "n30-coffee-grinder"
           ]
         },
         {
@@ -298,8 +301,8 @@ window.AUDIMAX_DATA = {
           ],
           "condition": "Bei mehr als 600 Gästen",
           "photos": [
-            "alea-front",
-            "fridge-queue-stored"
+            "n30-alea-overview",
+            "n30-extra-fridge-stored"
           ],
           "order": 10
         },
@@ -310,7 +313,10 @@ window.AUDIMAX_DATA = {
             "Der Schlüssel für die Tischschlösser befindet sich am Alea-Schlüsselbund.",
             "Die Tische abwischen und die roten Tischlampen auf den Tischen rund um die Alea verteilen."
           ],
-          "order": 11
+          "order": 11,
+          "photos": [
+            "n30-alea-tables"
+          ]
         },
         {
           "id": "alea-surfaces-ready",
@@ -326,17 +332,22 @@ window.AUDIMAX_DATA = {
           "info": [
             "Kassentablets 1–3 von rechts nach links Richtung Garderobe anordnen. Kassentablet und EC-Gerät müssen dieselbe Kassennummer haben.",
             "Die Kassenlade sollte dieselbe Nummer haben. Bei abweichender Zuordnung die Kassenladen immer in aufsteigender Reihenfolge verwenden.",
-            "Die Kassentablets können auf der Theke oder auf der Arbeitsfläche stehen – je nachdem, wo sie sich am ergonomischsten bedienen lassen. Nur das EC-Lesegerät muss für Gäste zugänglich auf der Theke bereitliegen."
+            "Die Kassentablets können auf der Theke oder auf der Arbeitsfläche stehen – je nachdem, wo sie sich am ergonomischsten bedienen lassen. Nur das EC-Lesegerät muss für Gäste zugänglich auf der Theke bereitliegen.",
+            "Üblicherweise werden die Nummern 1–5 verwendet. Bei aufeinanderfolgenden Veranstaltungen können die Nummern abweichen. Entscheidend ist immer: Kassentablet und EC-Terminal müssen dieselbe Nummer haben."
           ],
           "photos": [
-            "alea-registers-marked",
-            "alea-registers-staff-pending"
+            "n30-alea-register-1",
+            "n30-alea-register-2"
           ],
           "children": [
             {
               "id": "alea-stations-devices",
               "label": "Kassentablet und EC-Gerät zuordnen, Kassenlade bereitstellen",
-              "info": []
+              "info": [],
+              "photos": [
+                "n30-alea-register-1",
+                "n30-alea-register-2"
+              ]
             },
             {
               "id": "alea-stations-tip",
@@ -346,13 +357,19 @@ window.AUDIMAX_DATA = {
             {
               "id": "alea-stations-tools",
               "label": "Zwei Flaschenöffner und ein Gefäß für Kronkorken bereitstellen",
-              "info": []
+              "info": [],
+              "photos": [
+                "n30-alea-register-1"
+              ]
             },
             {
               "id": "alea-stations-snacks",
               "label": "Snackbox und Brezenständer mit Servietten bereitstellen",
               "info": [
                 "Den Inhalt der Snackbox prüfen und fehlende Ware ergänzen."
+              ],
+              "photos": [
+                "n30-alea-register-1"
               ]
             }
           ],
@@ -367,7 +384,8 @@ window.AUDIMAX_DATA = {
             "Die Beleuchtung über die entsprechende App auf Kasse 1 einschalten."
           ],
           "photos": [
-            "alea-register-location"
+            "n30-stone-atmosphere",
+            "n30-light-controls"
           ],
           "order": 14
         },
@@ -392,7 +410,8 @@ window.AUDIMAX_DATA = {
             "Im Catering werden grundsätzlich keine veganen Milchalternativen angeboten."
           ],
           "photos": [
-            "alea-coffee-marked",
+            "n30-coffee-machine",
+            "n30-coffee-grinder",
             "paper-cups"
           ],
           "order": 16
@@ -401,7 +420,8 @@ window.AUDIMAX_DATA = {
           "id": "alea-coffee-guests",
           "label": "Kaffeestation für Gäste vorbereiten",
           "info": [
-            "Zucker, Rührstäbchen und Strohhalme an zentraler Stelle bereitstellen."
+            "Zuckeretagere und Rührstäbchen liegen vor dem Aufbau auf der Arbeitsfläche der Alea.",
+            "Zuckeretagere und Rührstäbchen nebeneinander an zentraler Stelle für die Gäste bereitstellen. Auch Strohhalme bereithalten."
           ],
           "order": 17,
           "photos": [
@@ -412,10 +432,14 @@ window.AUDIMAX_DATA = {
           "id": "alea-glasses",
           "label": "Sekt- und Weinstation vorbereiten",
           "info": [
-            "Ausreichend Wein- und Sektgläser auf der Arbeitsfläche vor dem Fernseher bereitstellen.",
+            "Ausreichend saubere, leere Wein- und Sektgläser auf der Arbeitsfläche vor dem Fernseher bereitstellen.",
             "Unter der Glasvitrine jeweils ein volles Rack mit Wein- und Sektgläsern bereithalten."
           ],
-          "order": 18
+          "order": 18,
+          "photos": [
+            "n30-glass-station",
+            "n30-glass-reserve"
+          ]
         },
         {
           "id": "alea-snack-display",
@@ -426,8 +450,8 @@ window.AUDIMAX_DATA = {
             "Auf der Vitrine je eine Flasche jedes angebotenen Getränks in die entsprechenden Displays stellen."
           ],
           "photos": [
-            "alea-display-marked",
-            "showcase-light-plug"
+            "n30-alea-showcase",
+            "n30-showcase-plug"
           ],
           "order": 19
         },
@@ -438,8 +462,7 @@ window.AUDIMAX_DATA = {
             "Auf der Theke Richtung Damentoiletten zwei Handtücher auslegen. Darauf werden die Racks aus der Spülmaschine zum Polieren abgestellt."
           ],
           "photos": [
-            "alea-front-detail",
-            "alea-side"
+            "n30-drying-station"
           ],
           "order": 20
         },
@@ -461,8 +484,9 @@ window.AUDIMAX_DATA = {
         }
       ],
       "finalPhotos": [
-        "alea-side",
-        "alea-front"
+        "n30-alea-overview",
+        "n30-alea-showcase",
+        "n30-alea-register-1"
       ],
       "notes": [
         "Die Alea ist die zentrale Verkaufsstelle im Eventcatering. Hier erhalten Gäste Getränke und Snacks; Kaffee wird nur vor Veranstaltungsbeginn angeboten.",
@@ -483,9 +507,11 @@ window.AUDIMAX_DATA = {
             "Die benötigten Elemente entsprechend dem Gästeaufkommen aufbauen und anschließen."
           ],
           "photos": [
+            "n30-black-front",
+            "n30-black-one-staff",
+            "n30-black-two-staff",
             "h2-elements",
-            "black-one-element",
-            "black-two-elements"
+            "n30-black-side"
           ],
           "order": 1
         },
@@ -503,7 +529,8 @@ window.AUDIMAX_DATA = {
           "info": [
             "An der schwarzen Bar werden Kassentablets 4–5 eingesetzt. Kassentablet und EC-Gerät müssen dieselbe Nummer haben.",
             "Die Kassenlade kann eine andere Nummer haben. An der schwarzen Bar immer die höchsten der für den Einsatz verwendeten Kassenladennummern einsetzen.",
-            "Die Kassentablets können auf der Theke oder auf der Arbeitsfläche stehen – je nachdem, wo sie sich am ergonomischsten bedienen lassen. Nur das EC-Lesegerät muss für Gäste zugänglich auf der Theke bereitliegen."
+            "Die Kassentablets können auf der Theke oder auf der Arbeitsfläche stehen – je nachdem, wo sie sich am ergonomischsten bedienen lassen. Nur das EC-Lesegerät muss für Gäste zugänglich auf der Theke bereitliegen.",
+            "Üblicherweise werden die Nummern 1–5 verwendet. Bei aufeinanderfolgenden Veranstaltungen können die Nummern abweichen. Entscheidend ist immer: Kassentablet und EC-Terminal müssen dieselbe Nummer haben."
           ],
           "children": [
             {
@@ -529,7 +556,10 @@ window.AUDIMAX_DATA = {
               ]
             }
           ],
-          "order": 3
+          "order": 3,
+          "photos": [
+            "n30-black-register"
+          ]
         },
         {
           "id": "black-display",
@@ -538,7 +568,7 @@ window.AUDIMAX_DATA = {
             "Je eine Flasche jedes angebotenen Getränks auf dem Kühlschrankelement platzieren."
           ],
           "photos": [
-            "black-two-ready"
+            "n30-black-front"
           ],
           "order": 4
         },
@@ -549,9 +579,7 @@ window.AUDIMAX_DATA = {
             "Wenn das Mittelelement aufgebaut ist, die Gläser darauf bereitstellen. Andernfalls die Gläser im Rack hinter der Theke bereithalten."
           ],
           "photos": [
-            "black-glasses",
-            "black-one-element",
-            "black-two-ready"
+            "n30-black-one-staff"
           ],
           "order": 5
         },
@@ -563,7 +591,12 @@ window.AUDIMAX_DATA = {
             "Die Musik mit der Alea synchronisieren.",
             "Die Audimax-Beleuchtung über die Lichtschalter neben den Aufzügen einstellen. Das Catering-Ambientelicht wird über Kasse 1 gesteuert."
           ],
-          "order": 6
+          "order": 6,
+          "photos": [
+            "n30-stone-atmosphere",
+            "n30-light-controls",
+            "n30-black-speaker"
+          ]
         },
         {
           "id": "black-seating-returns",
@@ -573,7 +606,8 @@ window.AUDIMAX_DATA = {
             "Einen Getränkekistenständer mit leeren Getränkekisten für die Leergutrückgabe aufstellen. Der Kistenständer steht ebenfalls in H2."
           ],
           "photos": [
-            "stone-seating"
+            "n30-bottle-returns",
+            "n30-stone-atmosphere"
           ],
           "order": 7
         },
@@ -581,7 +615,7 @@ window.AUDIMAX_DATA = {
           "id": "black-preorder-areas",
           "label": "Vorbestellungsareale vorbereiten",
           "info": [
-            "Auf der Bestellseite der jeweiligen Veranstaltung prüfen, welche Areale freigeschaltet sind.",
+            "Auf der Bestellseite der jeweiligen Veranstaltung prüfen, ob Steinernes Meer, Pustet oder beide Areale freigeschaltet sind. Nur die freigegebenen Bereiche vorbereiten.",
             "Jeden Stehtisch mit dem passenden Tischaufsteller versehen und einzelne Tischlampen verteilen.",
             "In jedem Areal einen Vorbestellungsbanner mit Strahler aufstellen. Die Banner befinden sich im Backraum Alea."
           ],
@@ -592,10 +626,8 @@ window.AUDIMAX_DATA = {
             }
           ],
           "photos": [
-            "spotlights",
-            "preorder-banner",
-            "preorder-tables",
-            "pustet-ready"
+            "n30-stone-atmosphere",
+            "n30-pustet-atmosphere"
           ],
           "order": 8
         }
@@ -606,9 +638,8 @@ window.AUDIMAX_DATA = {
       ],
       "conditions": [],
       "finalPhotos": [
-        "black-one-element",
-        "black-two-ready",
-        "stone-seating"
+        "n30-black-front",
+        "n30-black-one-staff"
       ]
     },
     {
@@ -622,7 +653,11 @@ window.AUDIMAX_DATA = {
           "info": [
             "Getränkeschübe und Kühlschränke prüfen. Den Zusatzkühlschrank an Kasse 3 einbeziehen, wenn er aufgebaut ist."
           ],
-          "order": 1
+          "order": 1,
+          "photos": [
+            "n30-extra-fridge-stocked",
+            "n30-black-fridge-stocked"
+          ]
         },
         {
           "id": "drinks-presale-refill",
@@ -635,7 +670,8 @@ window.AUDIMAX_DATA = {
           "photos": [
             "unikat-cold-room",
             "unikat-cold-stock",
-            "unikat-dry-storage"
+            "unikat-dry-storage",
+            "n30-black-fridge-detail"
           ],
           "order": 2
         },
@@ -648,9 +684,8 @@ window.AUDIMAX_DATA = {
             "Das gemeinsam genutzte Getränkelager ordentlich hinterlassen."
           ],
           "photos": [
-            "cellar-stock-wide",
-            "cellar-stock",
-            "cellar-stock-detail"
+            "n30-drink-refill",
+            "cellar-stock-wide"
           ],
           "order": 3
         }
@@ -678,7 +713,11 @@ window.AUDIMAX_DATA = {
             "Die Getränkekühlung an Alea und schwarzer Bar möglichst zeitnah auffüllen, damit die Getränke bis Pausenbeginn ausreichend gekühlt sind."
           ],
           "condition": "Möglichst frühzeitig",
-          "order": 1
+          "order": 1,
+          "photos": [
+            "n30-extra-fridge-stocked",
+            "n30-black-fridge-stocked"
+          ]
         },
         {
           "id": "pause-collect-glasses",
@@ -694,7 +733,11 @@ window.AUDIMAX_DATA = {
           "info": [
             "Die eingesammelten Gläser spülen, polieren und für den Pausenverkauf bereitstellen."
           ],
-          "order": 3
+          "order": 3,
+          "photos": [
+            "n30-glass-reserve",
+            "n30-drying-station"
+          ]
         },
         {
           "id": "pause-snacks",
@@ -755,7 +798,11 @@ window.AUDIMAX_DATA = {
               "info": []
             }
           ],
-          "order": 5
+          "order": 5,
+          "photos": [
+            "n30-coffee-machine",
+            "n30-coffee-grinder"
+          ]
         },
         {
           "id": "pause-wardrobe-store",
@@ -838,7 +885,8 @@ window.AUDIMAX_DATA = {
           ],
           "condition": "Etwa 10 Minuten vor Pausenbeginn",
           "photos": [
-            "preorder-tables"
+            "n30-stone-atmosphere",
+            "n30-pustet-atmosphere"
           ],
           "order": 5
         }
@@ -883,7 +931,7 @@ window.AUDIMAX_DATA = {
           "order": 2,
           "condition": "Vor Veranstaltungsende",
           "photos": [
-            "fridge-queue-stored"
+            "n30-extra-fridge-stored"
           ]
         },
         {
@@ -927,7 +975,7 @@ window.AUDIMAX_DATA = {
           "order": 5,
           "condition": "Vor Veranstaltungsende",
           "photos": [
-            "backroom-racks"
+            "n30-glass-reserve"
           ]
         },
         {
@@ -972,7 +1020,7 @@ window.AUDIMAX_DATA = {
           "order": 8,
           "condition": "Vor Veranstaltungsende",
           "photos": [
-            "fridge-queue-stored"
+            "n30-extra-fridge-stored"
           ]
         },
         {
@@ -1001,7 +1049,10 @@ window.AUDIMAX_DATA = {
             "Sicherstellen, dass insbesondere die Glasplatten klar, sauber und frei von Beschlag und Schlieren sind."
           ],
           "order": 10,
-          "condition": "Vor Veranstaltungsende"
+          "condition": "Vor Veranstaltungsende",
+          "photos": [
+            "n30-alea-tidy"
+          ]
         },
         {
           "id": "alea-teardown-store-equipment",
@@ -1014,7 +1065,9 @@ window.AUDIMAX_DATA = {
           "order": 11,
           "condition": "Vor Veranstaltungsende",
           "photos": [
-            "alea-equipment-stored"
+            "n30-alea-storage-coffee",
+            "n30-alea-storage-sink",
+            "n30-alea-tidy"
           ]
         },
         {
@@ -1049,7 +1102,7 @@ window.AUDIMAX_DATA = {
           "order": 13,
           "condition": "Nach Veranstaltungsende",
           "photos": [
-            "backroom-racks"
+            "n30-glass-reserve"
           ]
         },
         {
@@ -1150,12 +1203,11 @@ window.AUDIMAX_DATA = {
         "Backöfen frühzeitig ausschalten und vor der Reinigung ausreichend abkühlen lassen. Achtung: Verbrennungsgefahr!"
       ],
       "finalPhotos": [
-        "backroom-order",
-        "wardrobe-stored",
-        "fridge-queue-stored",
-        "alea-tables-stored",
-        "alea-equipment-stored",
-        "cellar-return-pallets"
+        "n30-alea-tidy",
+        "n30-alea-storage-coffee",
+        "n30-alea-storage-sink",
+        "n30-extra-fridge-stored",
+        "backroom-order"
       ]
     },
     {
@@ -1255,9 +1307,6 @@ window.AUDIMAX_DATA = {
             }
           ],
           "photos": [
-            "table-signs",
-            "catering-register-storage",
-            "spotlights",
             "stone-area-cleared",
             "pustet-cleared"
           ]
@@ -1274,9 +1323,8 @@ window.AUDIMAX_DATA = {
             "Das mittlere Thekenelement, sofern aufgebaut, ebenfalls im Hörsaal 2 (H2) verstauen."
           ],
           "photos": [
-            "h2-elements",
-            "black-elements-gallery-stored",
-            "black-fridge-h2-stored"
+            "n30-black-elements-storage",
+            "h2-elements"
           ]
         },
         {
@@ -1291,7 +1339,8 @@ window.AUDIMAX_DATA = {
             "Lautsprecher im Regal unter dem Arbeitsbereich „Aufbacken“ verstauen."
           ],
           "photos": [
-            "backroom"
+            "n30-light-controls",
+            "n30-black-speaker"
           ]
         },
         {
@@ -1317,11 +1366,10 @@ window.AUDIMAX_DATA = {
         "Die abschließende Müll- und Leergutentsorgung sowie das Spülen und Verräumen der Gläser erfolgen im Rahmen der Checkliste „Abbau Alea“."
       ],
       "finalPhotos": [
+        "n30-black-elements-storage",
         "stone-area-cleared",
-        "stone-area-cleared-wide",
-        "pustet-cleared",
-        "black-elements-gallery-stored",
-        "black-fridge-h2-stored"
+        "h2-elements",
+        "pustet-cleared"
       ]
     }
   ],
@@ -1358,21 +1406,21 @@ window.AUDIMAX_DATA = {
       "id": "catering-register-storage",
       "title": "Catering-Kassen",
       "state": "Ablage im Backraum",
-      "src": "assets/photos/catering-register-storage.jpg",
+      "src": "assets/nov30/legacy-catering-register-storage.jpg",
       "category": "Lagerplätze und Arbeitsmittel"
     },
     {
       "id": "backroom-racks",
       "title": "Gläserracks und Verbrauchsmaterial",
       "state": "Geordnet im Backraum",
-      "src": "assets/photos/backroom-racks.jpg",
+      "src": "assets/nov30/legacy-backroom-racks.jpg",
       "category": "Lagerplätze und Arbeitsmittel"
     },
     {
       "id": "backroom-order",
       "title": "Backraum Alea",
       "state": "Aufgeräumt",
-      "src": "assets/photos/backroom-order.jpg",
+      "src": "assets/nov30/legacy-backroom-order.jpg",
       "category": "Aufgeräumte Bereiche"
     },
     {
@@ -1386,7 +1434,7 @@ window.AUDIMAX_DATA = {
       "id": "paper-cups",
       "title": "Pappbecher",
       "state": "Ablage im Backraum",
-      "src": "assets/photos/paper-cups.jpg",
+      "src": "assets/nov30/legacy-paper-cups.jpg",
       "category": "Lagerplätze und Arbeitsmittel"
     },
     {
@@ -1407,7 +1455,7 @@ window.AUDIMAX_DATA = {
       "id": "ovens",
       "title": "Backöfen",
       "state": "Backraum Alea",
-      "src": "assets/photos/ovens.jpg",
+      "src": "assets/nov30/legacy-ovens.jpg",
       "category": "Lagerplätze und Arbeitsmittel"
     },
     {
@@ -1428,14 +1476,14 @@ window.AUDIMAX_DATA = {
       "id": "wardrobe-stored",
       "title": "Garderobenmaterial",
       "state": "Verstaut unter der Theke",
-      "src": "assets/photos/wardrobe-stored.jpg",
+      "src": "assets/nov30/legacy-wardrobe-stored.jpg",
       "category": "Aufgeräumte Bereiche"
     },
     {
       "id": "wardrobe-ready",
       "title": "Garderobe",
       "state": "Aufgebaut",
-      "src": "assets/photos/wardrobe-ready.jpg",
+      "src": "assets/nov30/legacy-wardrobe-ready.jpg",
       "category": "Aufbau und Verkaufsbereiche"
     },
     {
@@ -1449,7 +1497,7 @@ window.AUDIMAX_DATA = {
       "id": "cellar-stock-wide",
       "title": "Getränkelager Audimax",
       "state": "Geordnet · Übersicht",
-      "src": "assets/photos/cellar-stock-wide.jpg",
+      "src": "assets/nov30/legacy-cellar-stock-wide.jpg",
       "category": "Lagerplätze und Arbeitsmittel"
     },
     {
@@ -1470,7 +1518,7 @@ window.AUDIMAX_DATA = {
       "id": "h2-elements",
       "title": "Kühlschrank- und Mittelelement",
       "state": "Lagerplatz in H2",
-      "src": "assets/photos/h2-elements.jpg",
+      "src": "assets/nov30/legacy-h2-elements.jpg",
       "category": "Lagerplätze und Arbeitsmittel"
     },
     {
@@ -1512,14 +1560,14 @@ window.AUDIMAX_DATA = {
       "id": "stone-area-cleared",
       "title": "Steinernes Meer",
       "state": "Aufgeräumt",
-      "src": "assets/photos/stone-area-cleared.jpg",
+      "src": "assets/nov30/legacy-stone-area-cleared.jpg",
       "category": "Aufgeräumte Bereiche"
     },
     {
       "id": "stone-area-cleared-wide",
       "title": "Steinernes Meer",
       "state": "Aufgeräumt · Gesamtansicht",
-      "src": "assets/photos/stone-area-cleared-wide.jpg",
+      "src": "assets/nov30/legacy-stone-area-cleared-wide.jpg",
       "category": "Aufgeräumte Bereiche"
     },
     {
@@ -1547,35 +1595,35 @@ window.AUDIMAX_DATA = {
       "id": "unikat-cold-stock",
       "title": "Getränkekühlhaus UNIKAT",
       "state": "Getränkebestand",
-      "src": "assets/photos/unikat-cold-stock.jpg",
+      "src": "assets/nov30/legacy-unikat-cold-stock.jpg",
       "category": "Lagerplätze und Arbeitsmittel"
     },
     {
       "id": "unikat-cold-room",
       "title": "Getränkekühlhaus UNIKAT",
       "state": "Übersicht",
-      "src": "assets/photos/unikat-cold-room.jpg",
+      "src": "assets/nov30/legacy-unikat-cold-room.jpg",
       "category": "Lagerplätze und Arbeitsmittel"
     },
     {
       "id": "unikat-dry-storage",
       "title": "Trockenlager UNIKAT",
       "state": "Wein und Vorräte",
-      "src": "assets/photos/unikat-dry-storage.jpg",
+      "src": "assets/nov30/legacy-unikat-dry-storage.jpg",
       "category": "Lagerplätze und Arbeitsmittel"
     },
     {
       "id": "pretzel-freezer",
       "title": "Brezen",
       "state": "Gefrierschrank im Waschraum",
-      "src": "assets/photos/pretzel-freezer.jpg",
+      "src": "assets/nov30/legacy-pretzel-freezer.jpg",
       "category": "Lagerplätze und Arbeitsmittel"
     },
     {
       "id": "unikat-washroom",
       "title": "Waschraum UNIKAT",
       "state": "Zugang zum Gefrierschrank",
-      "src": "assets/photos/unikat-washroom.jpg",
+      "src": "assets/nov30/legacy-unikat-washroom.jpg",
       "category": "Lagerplätze und Arbeitsmittel"
     },
     {
@@ -1588,29 +1636,29 @@ window.AUDIMAX_DATA = {
     {
       "id": "fridge3-setup",
       "title": "Kühlschrank Kasse 3",
-      "state": "Aufgebaut",
-      "src": "",
+      "state": "Referenzfoto",
+      "src": "assets/nov30/extra-fridge-stocked.jpg",
       "category": "Lagerplätze und Arbeitsmittel"
     },
     {
       "id": "counter-fridge-controls",
       "title": "Thekenkühlschrank",
-      "state": "Stecker und Schalter – Markierungen folgen",
-      "src": "",
+      "state": "Referenzfoto",
+      "src": "assets/nov30/counter-fridge-switch.jpg",
       "category": "Lagerplätze und Arbeitsmittel"
     },
     {
       "id": "showcase-light-plug",
       "title": "Glasvitrine",
-      "state": "Steckverbindung der Beleuchtung",
-      "src": "",
+      "state": "Referenzfoto",
+      "src": "assets/nov30/showcase-plug.jpg",
       "category": "Lagerplätze und Arbeitsmittel"
     },
     {
       "id": "foyer-light-switches",
       "title": "Foyerbeleuchtung",
-      "state": "Schalterstellung – Abbildung folgt",
-      "src": "",
+      "state": "Referenzfoto",
+      "src": "assets/nov30/light-controls.jpg",
       "category": "Lagerplätze und Arbeitsmittel"
     },
     {
@@ -1631,21 +1679,21 @@ window.AUDIMAX_DATA = {
       "id": "cellar-return-pallets",
       "title": "Leergutpaletten Audimax-Keller",
       "state": "Referenz · Lagerplätze im Audimax-Keller",
-      "src": "assets/photos/cellar-stock-detail.jpg",
+      "src": "assets/nov30/legacy-cellar-return-pallets.jpg",
       "category": "Aufgeräumte Bereiche"
     },
     {
       "id": "pustet-cleared",
       "title": "Bereich Pustet",
       "state": "Zurückgebaut · Stehtische an der Wand",
-      "src": "assets/photos/pustet-cleared.jpg",
+      "src": "assets/nov30/legacy-pustet-cleared.jpg",
       "category": "Aufgeräumte Bereiche"
     },
     {
       "id": "black-elements-gallery-stored",
       "title": "Kühlelemente Schwarze Bar",
-      "state": "Eingelagert · Audimax Galerie",
-      "src": "",
+      "state": "Referenzfoto",
+      "src": "assets/nov30/black-elements-storage.jpg",
       "category": "Aufgeräumte Bereiche"
     },
     {
@@ -1658,8 +1706,8 @@ window.AUDIMAX_DATA = {
     {
       "id": "coffee-controls-pending",
       "title": "Kaffeemaschine und Kaffeemühle",
-      "state": "Detailfoto wird nachgereicht",
-      "src": "",
+      "state": "Referenzfoto",
+      "src": "assets/nov30/coffee-machine.jpg",
       "category": "Lagerplätze und Arbeitsmittel"
     },
     {
@@ -1672,8 +1720,8 @@ window.AUDIMAX_DATA = {
     {
       "id": "alea-registers-staff-pending",
       "title": "Alea-Kassenstationen",
-      "state": "Ansicht aus Sicht des Personals · Foto wird nachgereicht",
-      "src": "",
+      "state": "Referenzfoto",
+      "src": "assets/nov30/alea-register-1.jpg",
       "category": "Lagerplätze und Arbeitsmittel"
     },
     {
@@ -1709,6 +1757,230 @@ window.AUDIMAX_DATA = {
       "title": "Alea · Glasvitrine und Getränkedisplay",
       "state": "Vitrine und Getränkeflaschen gelb markiert",
       "src": "assets/photos/alea-display-marked.png",
+      "category": "Aufbau und Verkaufsbereiche"
+    },
+    {
+      "id": "n30-drying-station",
+      "title": "Alea · Abtrockenstation",
+      "state": "Referenzansicht",
+      "src": "assets/nov30/drying-station.jpg",
+      "category": "Aufbau und Verkaufsbereiche"
+    },
+    {
+      "id": "n30-alea-storage-coffee",
+      "title": "Alea · Kaffeemittel ordentlich verstaut",
+      "state": "Referenzansicht",
+      "src": "assets/nov30/alea-storage-coffee.jpg",
+      "category": "Aufgeräumte Bereiche"
+    },
+    {
+      "id": "n30-alea-storage-sink",
+      "title": "Alea · Spülbereich ordentlich verstaut",
+      "state": "Referenzansicht",
+      "src": "assets/nov30/alea-storage-sink.jpg",
+      "category": "Aufgeräumte Bereiche"
+    },
+    {
+      "id": "n30-alea-tidy",
+      "title": "Alea · Arbeitsfläche aufgeräumt",
+      "state": "Referenzansicht",
+      "src": "assets/nov30/alea-tidy.jpg",
+      "category": "Aufgeräumte Bereiche"
+    },
+    {
+      "id": "n30-drink-refill",
+      "title": "Alea · Getränkenachschub für die Pause",
+      "state": "Referenzansicht",
+      "src": "assets/nov30/drink-refill.jpg",
+      "category": "Lagerplätze und Arbeitsmittel"
+    },
+    {
+      "id": "n30-coffee-machine",
+      "title": "Alea · Kaffeemaschine",
+      "state": "Referenzansicht",
+      "src": "assets/nov30/coffee-machine.jpg",
+      "category": "Aufbau und Verkaufsbereiche"
+    },
+    {
+      "id": "n30-coffee-grinder",
+      "title": "Alea · Kaffeemühle",
+      "state": "Referenzansicht",
+      "src": "assets/nov30/coffee-grinder.jpg",
+      "category": "Aufbau und Verkaufsbereiche"
+    },
+    {
+      "id": "n30-alea-register-1",
+      "title": "Alea · Kassenplatz 1 aus Personalsicht",
+      "state": "Referenzansicht",
+      "src": "assets/nov30/alea-register-1.jpg",
+      "category": "Aufbau und Verkaufsbereiche"
+    },
+    {
+      "id": "n30-alea-register-2",
+      "title": "Alea · Kassenplatz 2 aus Personalsicht",
+      "state": "Referenzansicht",
+      "src": "assets/nov30/alea-register-2.jpg",
+      "category": "Aufbau und Verkaufsbereiche"
+    },
+    {
+      "id": "n30-alea-tables",
+      "title": "Alea · vorbereitete Tische",
+      "state": "Referenzansicht",
+      "src": "assets/nov30/alea-tables.jpg",
+      "category": "Aufbau und Verkaufsbereiche"
+    },
+    {
+      "id": "n30-alea-showcase",
+      "title": "Alea · Snackvitrine und Getränkedisplay",
+      "state": "Referenzansicht",
+      "src": "assets/nov30/alea-showcase.jpg",
+      "category": "Aufbau und Verkaufsbereiche"
+    },
+    {
+      "id": "n30-showcase-plug",
+      "title": "Alea · Steckverbindung der Vitrinenbeleuchtung",
+      "state": "Referenzansicht",
+      "src": "assets/nov30/showcase-plug.jpg",
+      "category": "Lagerplätze und Arbeitsmittel"
+    },
+    {
+      "id": "n30-glass-reserve",
+      "title": "Alea · Reservegläser in Racks",
+      "state": "Referenzansicht",
+      "src": "assets/nov30/glass-reserve.jpg",
+      "category": "Aufbau und Verkaufsbereiche"
+    },
+    {
+      "id": "n30-glass-station",
+      "title": "Alea · leere Wein- und Sektgläser bereitgestellt",
+      "state": "Referenzansicht",
+      "src": "assets/nov30/glass-station.jpg",
+      "category": "Aufbau und Verkaufsbereiche"
+    },
+    {
+      "id": "n30-black-elements-storage",
+      "title": "Galerie · Barelemente verstaut",
+      "state": "Referenzansicht",
+      "src": "assets/nov30/black-elements-storage.jpg",
+      "category": "Aufgeräumte Bereiche"
+    },
+    {
+      "id": "n30-pustet-atmosphere",
+      "title": "Pustet · Vorbestellungsbereich",
+      "state": "Referenzansicht",
+      "src": "assets/nov30/pustet-atmosphere.jpg",
+      "category": "Aufbau und Verkaufsbereiche"
+    },
+    {
+      "id": "n30-black-fridge-stocked",
+      "title": "Schwarze Bar · Kühlschrank befüllt",
+      "state": "Referenzansicht",
+      "src": "assets/nov30/black-fridge-stocked.jpg",
+      "category": "Aufbau und Verkaufsbereiche"
+    },
+    {
+      "id": "n30-black-fridge-detail",
+      "title": "Schwarze Bar · Kühlschrank im Detail",
+      "state": "Referenzansicht",
+      "src": "assets/nov30/black-fridge-detail.jpg",
+      "category": "Aufbau und Verkaufsbereiche"
+    },
+    {
+      "id": "n30-black-one-staff",
+      "title": "Schwarze Bar · Aufbau mit einem Kühlelement",
+      "state": "Referenzansicht",
+      "src": "assets/nov30/black-one-staff.jpg",
+      "category": "Aufbau und Verkaufsbereiche"
+    },
+    {
+      "id": "n30-black-two-staff",
+      "title": "Schwarze Bar · Aufbau mit zwei Kühlelementen",
+      "state": "Referenzansicht",
+      "src": "assets/nov30/black-two-staff.jpg",
+      "category": "Aufbau und Verkaufsbereiche"
+    },
+    {
+      "id": "n30-black-front",
+      "title": "Schwarze Bar · Gästeansicht",
+      "state": "Referenzansicht",
+      "src": "assets/nov30/black-front.jpg",
+      "category": "Aufbau und Verkaufsbereiche"
+    },
+    {
+      "id": "n30-black-side",
+      "title": "Schwarze Bar · seitliche Ansicht",
+      "state": "Referenzansicht",
+      "src": "assets/nov30/black-side.jpg",
+      "category": "Aufbau und Verkaufsbereiche"
+    },
+    {
+      "id": "n30-bottle-returns",
+      "title": "Schwarze Bar · Leergutrückgabe",
+      "state": "Referenzansicht",
+      "src": "assets/nov30/bottle-returns.jpg",
+      "category": "Aufbau und Verkaufsbereiche"
+    },
+    {
+      "id": "n30-black-register",
+      "title": "Schwarze Bar · Kassenplatz aus Personalsicht",
+      "state": "Referenzansicht",
+      "src": "assets/nov30/black-register.jpg",
+      "category": "Aufbau und Verkaufsbereiche"
+    },
+    {
+      "id": "n30-black-speaker",
+      "title": "Schwarze Bar · Lautsprecher",
+      "state": "Referenzansicht",
+      "src": "assets/nov30/black-speaker.jpg",
+      "category": "Aufbau und Verkaufsbereiche"
+    },
+    {
+      "id": "n30-light-controls",
+      "title": "Audimax · Lichtschalter neben den Aufzügen",
+      "state": "Referenzansicht",
+      "src": "assets/nov30/light-controls.jpg",
+      "category": "Lagerplätze und Arbeitsmittel"
+    },
+    {
+      "id": "n30-stone-atmosphere",
+      "title": "Steinernes Meer · Tische und Atmosphäre",
+      "state": "Referenzansicht",
+      "src": "assets/nov30/stone-atmosphere.jpg",
+      "category": "Aufbau und Verkaufsbereiche"
+    },
+    {
+      "id": "n30-counter-fridge-switch",
+      "title": "Alea · Schalter des Thekenkühlschranks",
+      "state": "Referenzansicht",
+      "src": "assets/nov30/counter-fridge-switch.jpg",
+      "category": "Lagerplätze und Arbeitsmittel"
+    },
+    {
+      "id": "n30-extra-fridge-stored",
+      "title": "Alea · Zusatzkühlschrank verstaut",
+      "state": "Referenzansicht",
+      "src": "assets/nov30/extra-fridge-stored.jpg",
+      "category": "Aufgeräumte Bereiche"
+    },
+    {
+      "id": "n30-extra-fridge-stocked",
+      "title": "Alea · Zusatzkühlschrank befüllt",
+      "state": "Referenzansicht",
+      "src": "assets/nov30/extra-fridge-stocked.jpg",
+      "category": "Aufbau und Verkaufsbereiche"
+    },
+    {
+      "id": "n30-extra-fridge-controls",
+      "title": "Alea · Bedienfeld des Zusatzkühlschranks",
+      "state": "Referenzansicht",
+      "src": "assets/nov30/extra-fridge-controls.jpg",
+      "category": "Lagerplätze und Arbeitsmittel"
+    },
+    {
+      "id": "n30-alea-overview",
+      "title": "Alea · verkaufsbereiter Thekenbereich",
+      "state": "Referenzansicht",
+      "src": "assets/nov30/alea-overview.jpg",
       "category": "Aufbau und Verkaufsbereiche"
     }
   ],
